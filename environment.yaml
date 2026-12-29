@@ -1,0 +1,45 @@
+name: dsmlenvsp27
+channels:
+  - conda-forge
+dependencies:
+  - jupyterhub-singleuser
+  - python=3.12
+  - packaging
+  - nbgitpuller
+  - pip
+  - nb_conda_kernels
+  - jupyter
+  - jupyterlab
+  - ipykernel
+  - ipython_genutils
+  - jinja2
+  - jupyter-resource-usage
+  - nbformat
+  - ipywidgets
+  - notebook
+  - jupytext
+  - nbconvert
+  - conda-forge::pandoc
+  - nbclassic
+  - pandas
+  - numpy
+  - matplotlib
+  - scipy
+  - seaborn
+  - plotly
+  - altair
+  - scikit-learn
+  #- nltk=3.8.1
+  #- gensim
+  #- spacy=3.7.2
+  - requests
+  - beautifulsoup4
+  - lxml
+  - html5lib
+  - imbalanced-learn
+  - graphviz
+  - pip:
+    - dill
+    - otter-grader==7.0.0
+    - scikit-learn-extra
+    - datascience
